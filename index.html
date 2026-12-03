@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frutería Jovita — El mandado llega a tu hogar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pink: #ec1d8e;
+      --pink-deep: #be106e;
+      --pink-soft: #fff0f8;
+      --yellow: #ffe600;
+      --yellow-amber: #ffae00;
+      --green: #69be28;
+      --green-dark: #2c6e18;
+      --orange: #f4791f;
+      --ink: #1a1523;
+      --muted: #554c66;
+      --card: #ffffff;
+      --border: #f3c8e2;
+      --shadow: 0 14px 34px rgba(190, 16, 110, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255, 230, 0, 0.24), transparent 36%),
+        radial-gradient(circle at 88% 14%, rgba(236, 29, 142, 0.16), transparent 40%),
+        radial-gradient(circle at 50% 95%, rgba(105, 190, 40, 0.14), transparent 45%),
+        #fff9fc;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .display {
+      font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Top Banner */
+    .top-promo {
+      background: linear-gradient(90deg, var(--pink-deep), var(--pink), var(--orange));
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+
+    .top-promo span {
+      background: var(--yellow);
+      color: var(--ink);
+      padding: 2px 10px;
+      border-radius: 999px;
